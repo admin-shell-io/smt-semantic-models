@@ -32,6 +32,7 @@ All notable changes to this model will be documented in this section.
 Major changes:
 
 * CHANGE: make hazardousSubstanceImpact optional ([#182](https://github.com/admin-shell-io/smt-semantic-models/issues/182))
+* CHANGE: make batteryMaterialIdentifier and hazardousSubstanceIdentifier optional ([#176](https://github.com/admin-shell-io/smt-semantic-models/issues/176))
 
 ## [1.0.3] - November 2026
 

@@ -89,7 +89,7 @@
    samm:description "Material of battery."@en ;
    samm:properties ( 
       [ samm:property :batteryMaterialLocation ;  samm:payloadName "BatteryMaterialLocation" ] 
-      [ samm:property :batteryMaterialIdentifier ;  samm:payloadName "BatteryMaterialIdentifier" ]    
+      [ samm:property :batteryMaterialIdentifier ;  samm:optional true; samm:payloadName "BatteryMaterialIdentifier" ]    
       [ samm:property :batteryMaterialName ;  samm:payloadName "BatteryMaterialName" ]    
       [ samm:property :batteryMaterialMass ;  samm:optional true; samm:payloadName "BatteryMaterialMass" ]    
       [ samm:property :isCriticalRawMaterial ;  samm:payloadName "IsCriticalRawMaterial" ]     
@@ -101,7 +101,7 @@
    samm:properties ( 
 	[ samm:property :hazardousSubstanceClass ;  samm:optional true; samm:payloadName "HazardousSubstanceClass" ] 
     [ samm:property :hazardousSubstanceName ;  samm:payloadName "HazardousSubstanceName" ]   
-    [ samm:property :hazardousSubstanceIdentifier ;  samm:payloadName "HazardousSubstanceIdentifier" ] 
+    [ samm:property :hazardousSubstanceIdentifier ;  samm:optional true; samm:payloadName "HazardousSubstanceIdentifier" ] 
     [ samm:property :hazardousSubstanceConcentration ; samm:optional true; samm:payloadName "HazardousSubstanceConcentration" ]   
  	[ samm:property :hazardousSubstanceImpact ;  samm:optional true; samm:payloadName "HazardousSubstanceImpact" ] 
  	[ samm:property :hazardousSubstanceLocation ;  samm:optional true; samm:payloadName "HazardousSubstanceLocation" ]  	
