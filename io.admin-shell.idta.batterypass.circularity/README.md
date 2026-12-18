@@ -31,6 +31,12 @@ with license CC BY 4.0. (urn:samm:io.BatteryPass.Circularity:1.2.0#)
 # Changelog
 All notable changes to this model will be documented in this section.
 
+## [1.0.2] - December 2026
+
+Bugfix:
+
+* FIX: remove duplicate values in enumeration :RecycledMaterial ([#184](https://github.com/admin-shell-io/smt-semantic-models/issues/184))
+
 ## [1.0.1] - October 2026
 
 Other changes:

@@ -1,0 +1,49 @@
+{
+  "DismantlingAndRemovalInformation" : [ "7hU" ],
+  "SparePartSources" : [ {
+    "NameOfSupplier" : [ {
+      "en" : "ABC Company"
+    } ],
+    "AddressOfSupplier" : {
+      "NationalCode" : [ {
+        "en" : "DE"
+      } ],
+      "PostalCode" : [ {
+        "de" : "DE-10719"
+      } ],
+      "Street" : [ {
+        "de" : "Musterstrasse 1"
+      } ]
+    },
+    "EmailAddressOfSupplier" : {
+      "EmailAddress" : "email@muster-ag.de",
+      "PublicKey" : [ {
+        "en" : "0x07"
+      } ],
+      "TypeOfEmailAddress" : "office",
+      "TypeOfPublicKey" : [ {
+        "en" : "RSA"
+      } ]
+    },
+    "SupplierWebAddress" : "https://example.com/information/product/1224/contact",
+    "Components" : [ {
+      "PartName" : "Cell",
+      "PartNumber" : "mXZeCGmi5"
+    } ]
+  } ],
+  "RecycledContentInformation" : [ {
+    "PreConsumerShare" : 45.58,
+    "RecycledMaterial" : "Cobalt",
+    "PostConsumerShare" : 73.67
+  } ],
+  "SafetyMeasures" : {
+    "SafetyInstructions" : [ "EM0N9sSuXP" ],
+    "ExtinguishingAgents" : [ "z" ]
+  },
+  "EndOfLifeInformation" : {
+    "WastePrevention" : [ "yagEvF" ],
+    "SeparateCollection" : [ "rqww" ],
+    "InformationOnCollection" : [ "4j" ]
+  },
+  "RenewableContent" : -55429.6
+}
